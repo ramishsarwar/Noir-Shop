@@ -1,0 +1,46 @@
+export const products = [
+  {
+    id: 1,
+    name: "Tailored Wool Overcoat",
+    price: 890,
+    image: "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?q=80&w=800&auto=format&fit=crop",
+    category: "Clothing",
+    isNew: true,
+  },
+  {
+    id: 2,
+    name: "Swiss Automatic Watch",
+    price: 1450,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop",
+    category: "Watches",
+  },
+  {
+    id: 3,
+    name: "Italian Leather Tote",
+    price: 680,
+    image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop",
+    category: "Bags",
+    isNew: true,
+  },
+  {
+    id: 4,
+    name: "Merino Wool Sweater",
+    price: 295,
+    image: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=800&auto=format&fit=crop",
+    category: "Clothing",
+  },
+  {
+    id: 5,
+    name: "Chronograph Rose Gold",
+    price: 2250,
+    image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?q=80&w=800&auto=format&fit=crop",
+    category: "Watches",
+  },
+  {
+    id: 6,
+    name: "Full Grain Briefcase",
+    price: 520,
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800&auto=format&fit=crop",
+    category: "Bags",
+  },
+]
